@@ -1,0 +1,1 @@
+vending machine measures coin and read paper money.Each machine differs slightly but in general it identifies each coin with an electromagnetic field which measure thickness and diameter.Dollar bills are scanned with a laser which transmits to a small computer that deciphers each denomination collect the money.
